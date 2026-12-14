@@ -19,6 +19,7 @@ def validate(line: str) -> None:
 
 
 def main() -> None:
+    """Validate the excuse, then write it as the whole entry."""
     validate(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
