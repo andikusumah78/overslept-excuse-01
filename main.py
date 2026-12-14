@@ -15,6 +15,7 @@ def validate(line: str) -> None:
     assert "pillow negotiated a two-hour extension" in line
     assert "\n" not in line and line.strip() == line
     assert line.startswith("I woke at 6,") and line.endswith("extension.")
+    assert line.count(".") == 1 and len(line.split()) >= 15
 
 
 def main() -> None:
